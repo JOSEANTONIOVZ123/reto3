@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Amateur",
+    "year": 2024,
+    "genre": "Thriller",
+    "director": "Telmo Director",
+    "description": "Un contable se ve envuelto en una trama de blanqueo de dinero.",
+    "poster": "/img/portada.png"
+  },
+  {
+    "id": 2,
+    "title": "Funeral de lujo",
+    "year": 2022,
+    "genre": "Drama",
+    "director": "Lucía Martínez",
+    "description": "Una familia adinerada destapa secretos durante un funeral.",
+    "poster": "/img/portada.png"
+  },
+  {
+    "id": 3,
+    "title": "Encuentra al contable",
+    "year": 2021,
+    "genre": "Misterio",
+    "director": "Raúl Pérez",
+    "description": "Un investigador debe encontrar al contable desaparecido de una mafia local.",
+    "poster": "/img/portada.png"
+  },
+  {
+    "id": 4,
+    "title": "El mejor marciano",
+    "year": 2020,
+    "genre": "Ciencia ficción",
+    "director": "Marta García",
+    "description": "Un marciano se hace pasar por humano para participar en un reality show.",
+    "poster": "/img/portada.png"
+  }
+]

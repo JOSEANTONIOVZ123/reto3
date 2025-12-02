@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title><%= movie.title %> - Detalle</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="dark-bg">
+
+<header class="topbar">
+  <div class="logo">TELMO CINES</div>
+  <nav class="menu">
+    <span class="welcome">Bienvenido: <%= user.name %></span>
+    <a href="/peliculas">Mis pelis</a>
+    <a href="/logout">Cerrar sesión</a>
+  </nav>
+</header>
+
+<main class="main-content">
+  <section class="detail-layout">
+    <div class="detail-poster">
+      <img src="<%= movie.poster %>" alt="<%= movie.title %>">
+    </div>
+
+    <div class="detail-info">
+      <h1><%= movie.title %></h1>
+      <p class="detail-meta">
+        <strong>Año:</strong> <%= movie.year %> ·
+        <strong>Género:</strong> <%= movie.genre %> ·
+        <strong>Director:</strong> <%= movie.director %>
+      </p>
+
+      <p class="detail-desc"><%= movie.description %></p>
+
+      <h2>Mis copias de esta película</h2>
+
+      <% if (copies.length === 0) { %>
+        <p>No tienes ninguna copia de esta película.</p>
+      <% } else { %>
+        <table class="copies-table">
+          <thead>
+            <tr>
+              <th>ID copia</th>
+              <th>Formato</th>
+              <th>Estado</th>
+            </tr>
+          </thead>
+          <tbody>
+          <% copies.forEach(c => { %>
+            <tr>
+              <td><%= c.copyId %></td>
+              <td><%= c.format %></td>
+              <td><%= c.status %></td>
+            </tr>
+          <% }) %>
+          </tbody>
+        </table>
+      <% } %>
+
+      <p class="back-link">
+        <a href="/peliculas">← Volver al listado</a>
+      </p>
+    </div>
+  </section>
+</main>
+
+</body>
+</html>

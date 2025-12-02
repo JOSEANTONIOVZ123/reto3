@@ -1,0 +1,49 @@
+[
+    {
+      "id": 1,
+      "username": "jose",
+      "password": "1234",
+      "name": "José Antonio Villodres",
+      "copies": [
+        {
+          "copyId": 101,
+          "movieId": 1,
+          "format": "Blu-ray",
+          "status": "Disponible"
+        },
+        {
+          "copyId": 102,
+          "movieId": 2,
+          "format": "DVD",
+          "status": "Prestada"
+        },
+        {
+          "copyId": 103,
+          "movieId": 3,
+          "format": "Digital",
+          "status": "Disponible"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "username": "ana",
+      "password": "1234",
+      "name": "Ana Cliente",
+      "copies": [
+        {
+          "copyId": 201,
+          "movieId": 2,
+          "format": "Blu-ray",
+          "status": "Disponible"
+        },
+        {
+          "copyId": 202,
+          "movieId": 4,
+          "format": "Digital",
+          "status": "Disponible"
+        }
+      ]
+    }
+  ]
+  
